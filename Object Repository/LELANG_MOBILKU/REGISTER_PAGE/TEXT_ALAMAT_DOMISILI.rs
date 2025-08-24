@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>TEXT_ALAMAT_DOMISILI</name>
+   <tag></tag>
+   <elementGuidId>4e65ca08-20cb-4c04-91f3-2bf8dafb5fae</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//textarea[contains(@class,'border-primary-grey')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//textarea[contains(@class,'border-primary-grey')]</value>
+      <webElementGuid>a6911a65-3b46-4d4c-afe1-cb2418ee6d67</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

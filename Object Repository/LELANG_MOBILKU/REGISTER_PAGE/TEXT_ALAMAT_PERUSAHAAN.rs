@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>TEXT_ALAMAT_PERUSAHAAN</name>
+   <tag></tag>
+   <elementGuidId>6ea60f99-bbe2-429a-867d-78ee99f349dc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>(//textarea)[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>(//textarea)[2]</value>
+      <webElementGuid>a5915706-c406-4b10-9737-7528a18aab1b</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

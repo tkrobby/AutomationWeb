@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="E2E" time="91.503" tests="3" failures="0" errors="0">
+   <testsuite name="E2E" tests="3" failures="0" errors="0" time="91.503" skipped="0" timestamp="2025-08-24T01:56:30.539Z" hostname="mac-096467 - mac-096467" id="Test Suites/LELANG_MOBILKU/E2E">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/mac-096467/work/robby/AutomationWeb/Reports/20250824_085626/LELANG_MOBILKU/E2E/20250824_085626"/>
+         <property name="logFiles" value="/Users/mac-096467/work/robby/AutomationWeb/Reports/20250824_085626/LELANG_MOBILKU/E2E/20250824_085626/execution0.log, /Users/mac-096467/work/robby/AutomationWeb/Reports/20250824_085626/LELANG_MOBILKU/E2E/20250824_085626/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="mac-096467 - mac-096467"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.2.4.0"/>
+         <property name="browser" value="Chrome 139.0.7258.139"/>
+         <property name="userFullName" value="Robby"/>
+         <property name="hostAddress" value="192.168.1.20"/>
+         <property name="sessionId" value="ea38de339553945981148e80055c831f"/>
+         <property name="projectName" value="AutomationWeb"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/LELANG_MOBILKU/TC_001_REGISTER" time="44.391" classname="Test Cases/LELANG_MOBILKU/TC_001_REGISTER" status="PASSED">
+         <system-out><![CDATA[24-08-2025T08:56:30 - [TEST_CASE][PASSED] - Test Cases/LELANG_MOBILKU/TC_001_REGISTER: Test Cases/LELANG_MOBILKU/TC_001_REGISTER
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - RANDOM_NIK = utils.DataGenerator.generateSimpleNIK(): utils.DataGenerator.generateSimpleNIK is PASSED
+
+24-08-2025T08:56:31 - [MESSAGE][PASSED] - utils.DataGenerator.generateSimpleNIK is PASSED
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - PHONE_NUMBER = utils.DataGenerator.generatePhoneNumber(): utils.DataGenerator.generatePhoneNumber is PASSED
+
+24-08-2025T08:56:31 - [MESSAGE][PASSED] - utils.DataGenerator.generatePhoneNumber is PASSED
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - RANDOM_EMAIL = utils.DataGenerator.generateEmail("qamail.com"): utils.DataGenerator.generateEmail is PASSED
+
+24-08-2025T08:56:31 - [MESSAGE][PASSED] - utils.DataGenerator.generateEmail is PASSED
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - logInfo("Generated email: " + RANDOM_EMAIL): Generated email: user1756000591141289@qamail.com
+
+24-08-2025T08:56:31 - [MESSAGE][INFO] - Generated email: user1756000591141289@qamail.com
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - RANDOM_EMAIL_REGISTER = RANDOM_EMAIL: null
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - ACCOUNT_NUMBER = utils.DataGenerator.generateAccountNumber(): utils.DataGenerator.generateAccountNumber is PASSED
+
+24-08-2025T08:56:31 - [MESSAGE][PASSED] - utils.DataGenerator.generateAccountNumber is PASSED
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - logInfo("Generated Account Number: " + ACCOUNT_NUMBER): Generated Account Number: 7636275788
+
+24-08-2025T08:56:31 - [MESSAGE][INFO] - Generated Account Number: 7636275788
+
+24-08-2025T08:56:31 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+24-08-2025T08:56:31 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+24-08-2025T08:56:31 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T08:56:40 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+24-08-2025T08:56:40 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T08:56:41 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T08:56:41 - [TEST_STEP][PASSED] - DIRECT_URL = "https://" + BASIC_USERNAME + ":" + BASIC_PASSWORD + "@" + BASE_URL.replace("https://", ""): null
+
+24-08-2025T08:56:41 - [TEST_STEP][PASSED] - navigateToUrl(DIRECT_URL): Navigate to 'https://jkt:RsonSmW7UgLUKm9@auction.lelangmobilku.co.id/' successfully
+
+24-08-2025T08:56:43 - [MESSAGE][PASSED] - Navigate to 'https://jkt:RsonSmW7UgLUKm9@auction.lelangmobilku.co.id/' successfully
+
+24-08-2025T08:56:43 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/LINK_REGISTER")): Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/LINK_REGISTER' is clicked on
+
+24-08-2025T08:56:44 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/LINK_REGISTER' is clicked on
+
+24-08-2025T08:56:44 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TITLE_REGISTER_PAGE"), "Form Pendaftaran"): Actual text and expected text of test object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TITLE_REGISTER_PAGE' are matched.
+
+24-08-2025T08:56:45 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TITLE_REGISTER_PAGE' are matched.
+
+24-08-2025T08:56:45 - [TEST_STEP][PASSED] - "Form Data Diri": null
+
+24-08-2025T08:56:45 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_DEPAN"), DataGenerator.getRandomName()): Text 'DevaTest' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_DEPAN'
+
+24-08-2025T08:56:46 - [MESSAGE][PASSED] - Text 'DevaTest' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_DEPAN'
+
+24-08-2025T08:56:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_BELAKANG"), DataGenerator.getRandomName() + "Test"): Text 'WawanTest' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_BELAKANG'
+
+24-08-2025T08:56:47 - [MESSAGE][PASSED] - Text 'WawanTest' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_BELAKANG'
+
+24-08-2025T08:56:47 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TEMPAT_LAHIR"), "DEPONG"): Text 'DEPONG' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TEMPAT_LAHIR'
+
+24-08-2025T08:56:47 - [MESSAGE][PASSED] - Text 'DEPONG' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TEMPAT_LAHIR'
+
+24-08-2025T08:56:47 - [TEST_STEP][PASSED] - datePicker.DateHandler.selectDate(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TANGGAL_LAHIR"), "22/08/1995"): datePicker.DateHandler.selectDate is PASSED
+
+24-08-2025T08:56:48 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TANGGAL_LAHIR' is clicked on
+
+24-08-2025T08:56:48 - [MESSAGE][PASSED] - Found web element by test object Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TANGGAL_LAHIR
+
+24-08-2025T08:56:49 - [MESSAGE][PASSED] - Attribute 'value' of object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TANGGAL_LAHIR' is: '22/08/1995'
+
+24-08-2025T08:56:49 - [MESSAGE][PASSED] - datePicker.DateHandler.selectDate is PASSED
+
+24-08-2025T08:56:49 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/SELECT_DATE")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/SELECT_DATE' is clicked on
+
+24-08-2025T08:56:49 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/SELECT_DATE' is clicked on
+
+24-08-2025T08:56:49 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP"), RANDOM_NIK): Text '3734844475859997' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP'
+
+24-08-2025T08:56:50 - [MESSAGE][PASSED] - Text '3734844475859997' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP'
+
+24-08-2025T08:56:50 - [TEST_STEP][PASSED] - scrollToElement(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP"), 0): Scroll to object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP' successfully
+
+24-08-2025T08:56:50 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+24-08-2025T08:56:50 - [MESSAGE][PASSED] - Scroll to object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP' successfully
+
+24-08-2025T08:56:50 - [TEST_STEP][PASSED] - filePath = getProjectDir() + "/Upload/KTP.jpeg": null
+
+24-08-2025T08:56:50 - [TEST_STEP][PASSED] - uploadInput = findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_UPLOUD_FOTO"): null
+
+24-08-2025T08:56:50 - [TEST_STEP][PASSED] - uploadFile(uploadInput, filePath): File '/Users/mac-096467/work/robby/AutomationWeb/Upload/KTP.jpeg' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_UPLOUD_FOTO'
+
+24-08-2025T08:56:50 - [MESSAGE][PASSED] - File '/Users/mac-096467/work/robby/AutomationWeb/Upload/KTP.jpeg' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_UPLOUD_FOTO'
+
+24-08-2025T08:56:50 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/CHECKBOX_SEUMUR_HIDUP")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/CHECKBOX_SEUMUR_HIDUP' is clicked on
+
+24-08-2025T08:56:51 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/CHECKBOX_SEUMUR_HIDUP' is clicked on
+
+24-08-2025T08:56:51 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI' is clicked on
+
+24-08-2025T08:56:51 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI' is clicked on
+
+24-08-2025T08:56:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI"), "Jawa Barat"): Text 'Jawa Barat' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI'
+
+24-08-2025T08:56:52 - [MESSAGE][PASSED] - Text 'Jawa Barat' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI'
+
+24-08-2025T08:56:52 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI'
+
+24-08-2025T08:56:52 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI'
+
+24-08-2025T08:56:52 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA' is clicked on
+
+24-08-2025T08:56:52 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA' is clicked on
+
+24-08-2025T08:56:53 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA"), "Kab. Bogor"): Text 'Kab. Bogor' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA'
+
+24-08-2025T08:56:53 - [MESSAGE][PASSED] - Text 'Kab. Bogor' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA'
+
+24-08-2025T08:56:53 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA'
+
+24-08-2025T08:56:53 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA'
+
+24-08-2025T08:56:53 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_DOMISILI"), "Jalan Raya Bogor No 88"): Text 'Jalan Raya Bogor No 88' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_DOMISILI'
+
+24-08-2025T08:56:54 - [MESSAGE][PASSED] - Text 'Jalan Raya Bogor No 88' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_DOMISILI'
+
+24-08-2025T08:56:54 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_TELEPON"), PHONE_NUMBER): Text '087768150659' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_TELEPON'
+
+24-08-2025T08:56:55 - [MESSAGE][PASSED] - Text '087768150659' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_TELEPON'
+
+24-08-2025T08:56:55 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN' is clicked on
+
+24-08-2025T08:56:55 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN' is clicked on
+
+24-08-2025T08:56:55 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN"), "Pegawai Swasta"): Text 'Pegawai Swasta' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN'
+
+24-08-2025T08:56:56 - [MESSAGE][PASSED] - Text 'Pegawai Swasta' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN'
+
+24-08-2025T08:56:56 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN'
+
+24-08-2025T08:56:56 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN'
+
+24-08-2025T08:56:56 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PERUSAHAAN"), "FARM JAYA MAKMUR"): Text 'FARM JAYA MAKMUR' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PERUSAHAAN'
+
+24-08-2025T08:56:57 - [MESSAGE][PASSED] - Text 'FARM JAYA MAKMUR' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PERUSAHAAN'
+
+24-08-2025T08:56:57 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_PERUSAHAAN"), "SENTUL CITY NO 89"): Text 'SENTUL CITY NO 89' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_PERUSAHAAN'
+
+24-08-2025T08:56:57 - [MESSAGE][PASSED] - Text 'SENTUL CITY NO 89' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_PERUSAHAAN'
+
+24-08-2025T08:56:57 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_PERUSAHAAN"), "0219121200"): Text '0219121200' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_PERUSAHAAN'
+
+24-08-2025T08:56:58 - [MESSAGE][PASSED] - Text '0219121200' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_PERUSAHAAN'
+
+24-08-2025T08:56:58 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_NPWP_NIK")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_NPWP_NIK' is clicked on
+
+24-08-2025T08:56:58 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_NPWP_NIK' is clicked on
+
+24-08-2025T08:56:58 - [TEST_STEP][PASSED] - NPWP_COPY = getAttribute(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_NPWP"), "value"): Attribute 'value' of object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_NPWP' is: '3734844475859997'
+
+24-08-2025T08:56:58 - [MESSAGE][PASSED] - Attribute 'value' of object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_NPWP' is: '3734844475859997'
+
+24-08-2025T08:56:58 - [TEST_STEP][PASSED] - verifyMatch(NPWP_COPY, RANDOM_NIK, false): Actual text '3734844475859997' and expected text '3734844475859997' are matched 
+
+24-08-2025T08:56:58 - [MESSAGE][PASSED] - Actual text '3734844475859997' and expected text '3734844475859997' are matched 
+
+24-08-2025T08:56:58 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN' is clicked on
+
+24-08-2025T08:56:59 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN' is clicked on
+
+24-08-2025T08:56:59 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN"), "Mobil"): Text 'Mobil' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN'
+
+24-08-2025T08:56:59 - [MESSAGE][PASSED] - Text 'Mobil' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN'
+
+24-08-2025T08:56:59 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN'
+
+24-08-2025T08:57:00 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN'
+
+24-08-2025T08:57:00 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI' is clicked on
+
+24-08-2025T08:57:00 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI' is clicked on
+
+24-08-2025T08:57:00 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI"), "Kendaraan Penumpang"): Text 'Kendaraan Penumpang' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI'
+
+24-08-2025T08:57:01 - [MESSAGE][PASSED] - Text 'Kendaraan Penumpang' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI'
+
+24-08-2025T08:57:01 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI'
+
+24-08-2025T08:57:01 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI'
+
+24-08-2025T08:57:01 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN' is clicked on
+
+24-08-2025T08:57:01 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN' is clicked on
+
+24-08-2025T08:57:01 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN"), "Pribadi"): Text 'Pribadi' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN'
+
+24-08-2025T08:57:02 - [MESSAGE][PASSED] - Text 'Pribadi' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN'
+
+24-08-2025T08:57:02 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN'
+
+24-08-2025T08:57:02 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN'
+
+24-08-2025T08:57:02 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_EMAIL"), RANDOM_EMAIL): Text 'user1756000591141289@qamail.com' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_EMAIL'
+
+24-08-2025T08:57:03 - [MESSAGE][PASSED] - Text 'user1756000591141289@qamail.com' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_EMAIL'
+
+24-08-2025T08:57:03 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KATA_SANDI"), PASSWORD): Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KATA_SANDI'
+
+24-08-2025T08:57:03 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KATA_SANDI'
+
+24-08-2025T08:57:03 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KONFIRMASI_KATA_SANDI"), PASSWORD): Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KONFIRMASI_KATA_SANDI'
+
+24-08-2025T08:57:04 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KONFIRMASI_KATA_SANDI'
+
+24-08-2025T08:57:04 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_SELANJUTNYA")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_SELANJUTNYA' is clicked on
+
+24-08-2025T08:57:04 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_SELANJUTNYA' is clicked on
+
+24-08-2025T08:57:04 - [TEST_STEP][PASSED] - "Form Data Pembayaran": null
+
+24-08-2025T08:57:04 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMER_REKENING"), ACCOUNT_NUMBER): Text '7636275788' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMER_REKENING'
+
+24-08-2025T08:57:05 - [MESSAGE][PASSED] - Text '7636275788' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMER_REKENING'
+
+24-08-2025T08:57:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK' is clicked on
+
+24-08-2025T08:57:05 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK' is clicked on
+
+24-08-2025T08:57:05 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK"), "BANK BCA"): Text 'BANK BCA' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK'
+
+24-08-2025T08:57:05 - [MESSAGE][PASSED] - Text 'BANK BCA' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK'
+
+24-08-2025T08:57:05 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK'
+
+24-08-2025T08:57:06 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK'
+
+24-08-2025T08:57:06 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PEMILIK_REKENING"), DataGenerator.getRandomName() + " Test"): Text 'John Test' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PEMILIK_REKENING'
+
+24-08-2025T08:57:06 - [MESSAGE][PASSED] - Text 'John Test' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PEMILIK_REKENING'
+
+24-08-2025T08:57:07 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA' is clicked on
+
+24-08-2025T08:57:07 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA' is clicked on
+
+24-08-2025T08:57:07 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA"), "USAHA"): Text 'USAHA' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA'
+
+24-08-2025T08:57:07 - [MESSAGE][PASSED] - Text 'USAHA' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA'
+
+24-08-2025T08:57:07 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA'
+
+24-08-2025T08:57:08 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA'
+
+24-08-2025T08:57:08 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN' is clicked on
+
+24-08-2025T08:57:08 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN' is clicked on
+
+24-08-2025T08:57:08 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN"), "Bank Transfer"): Text 'Bank Transfer' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN'
+
+24-08-2025T08:57:09 - [MESSAGE][PASSED] - Text 'Bank Transfer' is set on object 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN'
+
+24-08-2025T08:57:09 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN'
+
+24-08-2025T08:57:09 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN'
+
+24-08-2025T08:57:09 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_DAFTAR")): Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_DAFTAR' is clicked on
+
+24-08-2025T08:57:10 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_DAFTAR' is clicked on
+
+24-08-2025T08:57:10 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+24-08-2025T08:57:15 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+24-08-2025T08:57:15 - [TEST_STEP][PASSED] - currentUrl = getUrl(): Current window's url is: 'https://auction.lelangmobilku.co.id/login'
+
+24-08-2025T08:57:15 - [MESSAGE][PASSED] - Current window's url is: 'https://auction.lelangmobilku.co.id/login'
+
+24-08-2025T08:57:15 - [TEST_STEP][PASSED] - verifyMatch(currentUrl, "https://auction.lelangmobilku.co.id/login", true): Actual text 'https://auction.lelangmobilku.co.id/login' and expected text 'https://auction.lelangmobilku.co.id/login' are matched  using regular expression
+
+24-08-2025T08:57:15 - [MESSAGE][PASSED] - Actual text 'https://auction.lelangmobilku.co.id/login' and expected text 'https://auction.lelangmobilku.co.id/login' are matched  using regular expression]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/LELANG_MOBILKU/TC_002_LOGIN" time="22.512" classname="Test Cases/LELANG_MOBILKU/TC_002_LOGIN" status="PASSED">
+         <system-out><![CDATA[24-08-2025T08:57:15 - [TEST_CASE][PASSED] - Test Cases/LELANG_MOBILKU/TC_002_LOGIN: Test Cases/LELANG_MOBILKU/TC_002_LOGIN
+
+24-08-2025T08:57:15 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+24-08-2025T08:57:15 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+24-08-2025T08:57:15 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+24-08-2025T08:57:15 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T08:57:18 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+24-08-2025T08:57:18 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T08:57:18 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T08:57:18 - [TEST_STEP][PASSED] - DIRECT_URL = "https://" + BASIC_USERNAME + ":" + BASIC_PASSWORD + "@" + BASE_URL.replace("https://", ""): null
+
+24-08-2025T08:57:18 - [TEST_STEP][PASSED] - navigateToUrl(DIRECT_URL): Navigate to 'https://jkt:RsonSmW7UgLUKm9@auction.lelangmobilku.co.id/' successfully
+
+24-08-2025T08:57:19 - [MESSAGE][PASSED] - Navigate to 'https://jkt:RsonSmW7UgLUKm9@auction.lelangmobilku.co.id/' successfully
+
+24-08-2025T08:57:19 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_EMAIL"), RANDOM_EMAIL_REGISTER): Text 'user1756000591141289@qamail.com' is set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_EMAIL'
+
+24-08-2025T08:57:21 - [MESSAGE][PASSED] - Text 'user1756000591141289@qamail.com' is set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_EMAIL'
+
+24-08-2025T08:57:21 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_PASSWORD"), PASSWORD): Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_PASSWORD'
+
+24-08-2025T08:57:22 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_PASSWORD'
+
+24-08-2025T08:57:22 - [TEST_STEP][WARNING] - switchToFrame(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/RECAPCHA"), 0): Timeout '0' is invalid. Using default page load timeout: '30'
+
+24-08-2025T08:57:22 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+24-08-2025T08:57:22 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_NOT_ROBOT")): Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_NOT_ROBOT' is clicked on
+
+24-08-2025T08:57:22 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_NOT_ROBOT' is clicked on
+
+24-08-2025T08:57:22 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+24-08-2025T08:57:22 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_REMEMBER_ME")): Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_REMEMBER_ME' is clicked on
+
+24-08-2025T08:57:31 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_REMEMBER_ME' is clicked on
+
+24-08-2025T08:57:31 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/BUTTON_MASUK")): Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/BUTTON_MASUK' is clicked on
+
+24-08-2025T08:57:32 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/BUTTON_MASUK' is clicked on
+
+24-08-2025T08:57:32 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+24-08-2025T08:57:37 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+24-08-2025T08:57:37 - [TEST_STEP][PASSED] - currentUrl = getUrl(): Current window's url is: 'https://auction.lelangmobilku.co.id/profil/data-diri'
+
+24-08-2025T08:57:37 - [MESSAGE][PASSED] - Current window's url is: 'https://auction.lelangmobilku.co.id/profil/data-diri'
+
+24-08-2025T08:57:37 - [TEST_STEP][PASSED] - verifyMatch(currentUrl, "https://auction.lelangmobilku.co.id/profil/data-diri", true): Actual text 'https://auction.lelangmobilku.co.id/profil/data-diri' and expected text 'https://auction.lelangmobilku.co.id/profil/data-diri' are matched  using regular expression
+
+24-08-2025T08:57:37 - [MESSAGE][PASSED] - Actual text 'https://auction.lelangmobilku.co.id/profil/data-diri' and expected text 'https://auction.lelangmobilku.co.id/profil/data-diri' are matched  using regular expression]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/LELANG_MOBILKU/TC_003_DEPOSIT" time="24.314" classname="Test Cases/LELANG_MOBILKU/TC_003_DEPOSIT" status="PASSED">
+         <system-out><![CDATA[24-08-2025T08:57:37 - [TEST_CASE][PASSED] - Test Cases/LELANG_MOBILKU/TC_003_DEPOSIT: Test Cases/LELANG_MOBILKU/TC_003_DEPOSIT
+
+24-08-2025T08:57:38 - [TEST_STEP][PASSED] - callTestCase(findTestCase("LELANG_MOBILKU/TC_002_LOGIN"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/LELANG_MOBILKU/TC_002_LOGIN' successfully
+
+24-08-2025T08:57:38 - [TEST_CASE][PASSED] - Test Cases/LELANG_MOBILKU/TC_002_LOGIN: Test Cases/LELANG_MOBILKU/TC_002_LOGIN
+
+24-08-2025T08:57:38 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+24-08-2025T08:57:38 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+24-08-2025T08:57:38 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+24-08-2025T08:57:38 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+24-08-2025T08:57:42 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+24-08-2025T08:57:42 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+24-08-2025T08:57:43 - [MESSAGE][PASSED] - Current window maximized
+
+24-08-2025T08:57:43 - [TEST_STEP][PASSED] - DIRECT_URL = "https://" + BASIC_USERNAME + ":" + BASIC_PASSWORD + "@" + BASE_URL.replace("https://", ""): null
+
+24-08-2025T08:57:43 - [TEST_STEP][PASSED] - navigateToUrl(DIRECT_URL): Navigate to 'https://jkt:RsonSmW7UgLUKm9@auction.lelangmobilku.co.id/' successfully
+
+24-08-2025T08:57:44 - [MESSAGE][PASSED] - Navigate to 'https://jkt:RsonSmW7UgLUKm9@auction.lelangmobilku.co.id/' successfully
+
+24-08-2025T08:57:44 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_EMAIL"), RANDOM_EMAIL_REGISTER): Text 'user1756000591141289@qamail.com' is set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_EMAIL'
+
+24-08-2025T08:57:45 - [MESSAGE][PASSED] - Text 'user1756000591141289@qamail.com' is set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_EMAIL'
+
+24-08-2025T08:57:45 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_PASSWORD"), PASSWORD): Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_PASSWORD'
+
+24-08-2025T08:57:46 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_PASSWORD'
+
+24-08-2025T08:57:46 - [TEST_STEP][WARNING] - switchToFrame(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/RECAPCHA"), 0): Timeout '0' is invalid. Using default page load timeout: '30'
+
+24-08-2025T08:57:46 - [MESSAGE][WARNING] - Timeout '0' is invalid. Using default page load timeout: '30'
+
+24-08-2025T08:57:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_NOT_ROBOT")): Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_NOT_ROBOT' is clicked on
+
+24-08-2025T08:57:46 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_NOT_ROBOT' is clicked on
+
+24-08-2025T08:57:46 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+24-08-2025T08:57:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_REMEMBER_ME")): Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_REMEMBER_ME' is clicked on
+
+24-08-2025T08:57:47 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_REMEMBER_ME' is clicked on
+
+24-08-2025T08:57:47 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/LOGIN_PAGE/BUTTON_MASUK")): Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/BUTTON_MASUK' is clicked on
+
+24-08-2025T08:57:55 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/LOGIN_PAGE/BUTTON_MASUK' is clicked on
+
+24-08-2025T08:57:55 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+24-08-2025T08:58:00 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+24-08-2025T08:58:00 - [TEST_STEP][PASSED] - currentUrl = getUrl(): Current window's url is: 'https://auction.lelangmobilku.co.id/profil/data-diri'
+
+24-08-2025T08:58:01 - [MESSAGE][PASSED] - Current window's url is: 'https://auction.lelangmobilku.co.id/profil/data-diri'
+
+24-08-2025T08:58:01 - [TEST_STEP][PASSED] - verifyMatch(currentUrl, "https://auction.lelangmobilku.co.id/profil/data-diri", true): Actual text 'https://auction.lelangmobilku.co.id/profil/data-diri' and expected text 'https://auction.lelangmobilku.co.id/profil/data-diri' are matched  using regular expression
+
+24-08-2025T08:58:01 - [MESSAGE][PASSED] - Actual text 'https://auction.lelangmobilku.co.id/profil/data-diri' and expected text 'https://auction.lelangmobilku.co.id/profil/data-diri' are matched  using regular expression
+
+24-08-2025T08:58:01 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/LELANG_MOBILKU/TC_002_LOGIN' successfully
+
+24-08-2025T08:58:01 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TAB_DEBOSIT")): Object: 'Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TAB_DEBOSIT' is clicked on
+
+24-08-2025T08:58:01 - [MESSAGE][PASSED] - Object: 'Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TAB_DEBOSIT' is clicked on
+
+24-08-2025T08:58:01 - [TEST_STEP][PASSED] - currentUrl = getUrl(): Current window's url is: 'https://auction.lelangmobilku.co.id/profil/deposit'
+
+24-08-2025T08:58:01 - [MESSAGE][PASSED] - Current window's url is: 'https://auction.lelangmobilku.co.id/profil/deposit'
+
+24-08-2025T08:58:01 - [TEST_STEP][PASSED] - verifyMatch(currentUrl, ".*profil/deposit.*", true): Actual text 'https://auction.lelangmobilku.co.id/profil/deposit' and expected text '.*profil/deposit.*' are matched  using regular expression
+
+24-08-2025T08:58:01 - [MESSAGE][PASSED] - Actual text 'https://auction.lelangmobilku.co.id/profil/deposit' and expected text '.*profil/deposit.*' are matched  using regular expression
+
+24-08-2025T08:58:01 - [TEST_STEP][PASSED] - verifyElementText(findTestObject("Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TITLE_PAGE_DEPOSIT"), "Deposit"): Actual text and expected text of test object 'Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TITLE_PAGE_DEPOSIT' are matched.
+
+24-08-2025T08:58:02 - [MESSAGE][PASSED] - Actual text and expected text of test object 'Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TITLE_PAGE_DEPOSIT' are matched.]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[24-08-2025T08:56:30 - [TEST_SUITE][PASSED] - E2E: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

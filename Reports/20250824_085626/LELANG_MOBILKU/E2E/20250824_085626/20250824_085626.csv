@@ -1,0 +1,98 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+E2E,Chrome 139.0.7258.139,,,24-08-2025 08:56:30,24-08-2025 08:58:02,1m - 31.703s,PASSED
+,,,,,,,
+Test Cases/LELANG_MOBILKU/TC_001_REGISTER,Chrome 139.0.7258.139,,,24-08-2025 08:56:30,24-08-2025 08:57:15,44.391s,PASSED
+RANDOM_NIK = utils.DataGenerator.generateSimpleNIK(),Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:31,0.026s,PASSED
+PHONE_NUMBER = utils.DataGenerator.generatePhoneNumber(),Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:31,0.005s,PASSED
+"RANDOM_EMAIL = utils.DataGenerator.generateEmail(""qamail.com"")",Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:31,0.051s,PASSED
+"logInfo(""Generated email: "" + RANDOM_EMAIL)",Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:31,0.009s,PASSED
+RANDOM_EMAIL_REGISTER = RANDOM_EMAIL,Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:31,0.079s,PASSED
+ACCOUNT_NUMBER = utils.DataGenerator.generateAccountNumber(),Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:31,0.005s,PASSED
+"logInfo(""Generated Account Number: "" + ACCOUNT_NUMBER)",Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:31,0.002s,PASSED
+"openBrowser("""")",Chrome 139.0.7258.139,,,24-08-2025 08:56:31,24-08-2025 08:56:40,9.365s,PASSED
+maximizeWindow(),Chrome 139.0.7258.139,,,24-08-2025 08:56:40,24-08-2025 08:56:41,0.508s,PASSED
+"DIRECT_URL = ""https://"" + BASIC_USERNAME + "":"" + BASIC_PASSWORD + ""@"" + BASE_URL.replace(""https://"", """")",Chrome 139.0.7258.139,,,24-08-2025 08:56:41,24-08-2025 08:56:41,0.013s,PASSED
+navigateToUrl(DIRECT_URL),Chrome 139.0.7258.139, Navigate url ,,24-08-2025 08:56:41,24-08-2025 08:56:43,2.550s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/LOGIN_PAGE/LINK_REGISTER""))",Chrome 139.0.7258.139, Click Register,,24-08-2025 08:56:43,24-08-2025 08:56:44,1.019s,PASSED
+"verifyElementText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TITLE_REGISTER_PAGE""), ""Form Pendaftaran"")",Chrome 139.0.7258.139,Assert direct to page form pendaftaran,,24-08-2025 08:56:44,24-08-2025 08:56:45,0.988s,PASSED
+"""Form Data Diri""",Chrome 139.0.7258.139,,,24-08-2025 08:56:45,24-08-2025 08:56:45,0.001s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_DEPAN""), DataGenerator.getRandomName())",Chrome 139.0.7258.139,Input field name depan,,24-08-2025 08:56:45,24-08-2025 08:56:46,0.855s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_BELAKANG""), DataGenerator.getRandomName() + ""Test"")",Chrome 139.0.7258.139,Input field name belakang,,24-08-2025 08:56:46,24-08-2025 08:56:47,0.543s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TEMPAT_LAHIR""), ""DEPONG"")",Chrome 139.0.7258.139,Input field tempat lahir,,24-08-2025 08:56:47,24-08-2025 08:56:47,0.536s,PASSED
+"datePicker.DateHandler.selectDate(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_TANGGAL_LAHIR""), ""22/08/1995"")",Chrome 139.0.7258.139,Input tanggal lahir,,24-08-2025 08:56:47,24-08-2025 08:56:49,1.329s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/SELECT_DATE""))",Chrome 139.0.7258.139,,,24-08-2025 08:56:49,24-08-2025 08:56:49,0.278s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP""), RANDOM_NIK)",Chrome 139.0.7258.139,Input Nik,,24-08-2025 08:56:49,24-08-2025 08:56:50,0.710s,PASSED
+"scrollToElement(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_KTP""), 0)",Chrome 139.0.7258.139,,,24-08-2025 08:56:50,24-08-2025 08:56:50,0.280s,PASSED
+"filePath = getProjectDir() + ""/Upload/KTP.jpeg""",Chrome 139.0.7258.139,Input Upload File KTP,,24-08-2025 08:56:50,24-08-2025 08:56:50,0.002s,PASSED
+"uploadInput = findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_UPLOUD_FOTO"")",Chrome 139.0.7258.139,,,24-08-2025 08:56:50,24-08-2025 08:56:50,0.008s,PASSED
+"uploadFile(uploadInput, filePath)",Chrome 139.0.7258.139,,,24-08-2025 08:56:50,24-08-2025 08:56:50,0.290s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/CHECKBOX_SEUMUR_HIDUP""))",Chrome 139.0.7258.139,Check Seumur hidup Berlaku KTP,,24-08-2025 08:56:50,24-08-2025 08:56:51,0.510s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI""))",Chrome 139.0.7258.139,Select Province,,24-08-2025 08:56:51,24-08-2025 08:56:51,0.262s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI""), ""Jawa Barat"")",Chrome 139.0.7258.139,,,24-08-2025 08:56:51,24-08-2025 08:56:52,0.486s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PROVINSI""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:56:52,24-08-2025 08:56:52,0.454s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA""))",Chrome 139.0.7258.139,Select Kota,,24-08-2025 08:56:52,24-08-2025 08:56:53,0.489s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA""), ""Kab. Bogor"")",Chrome 139.0.7258.139,,,24-08-2025 08:56:53,24-08-2025 08:56:53,0.470s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KOTA""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:56:53,24-08-2025 08:56:53,0.449s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_DOMISILI""), ""Jalan Raya Bogor No 88"")",Chrome 139.0.7258.139,Input Alamat Domisili,,24-08-2025 08:56:53,24-08-2025 08:56:54,0.774s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_TELEPON""), PHONE_NUMBER)",Chrome 139.0.7258.139,Input Nomor Telepon,,24-08-2025 08:56:54,24-08-2025 08:56:55,0.535s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN""))",Chrome 139.0.7258.139,Select Pekerjaan,,24-08-2025 08:56:55,24-08-2025 08:56:55,0.304s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN""), ""Pegawai Swasta"")",Chrome 139.0.7258.139,,,24-08-2025 08:56:55,24-08-2025 08:56:56,0.656s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_PEKERJAAN""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:56:56,24-08-2025 08:56:56,0.449s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PERUSAHAAN""), ""FARM JAYA MAKMUR"")",Chrome 139.0.7258.139,Input nama perusahaan,,24-08-2025 08:56:56,24-08-2025 08:56:57,0.728s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/TEXT_ALAMAT_PERUSAHAAN""), ""SENTUL CITY NO 89"")",Chrome 139.0.7258.139,Input Alamat Perusahaan,,24-08-2025 08:56:57,24-08-2025 08:56:57,0.494s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_PERUSAHAAN""), ""0219121200"")",Chrome 139.0.7258.139,Input Nomer Perusahaan,,24-08-2025 08:56:57,24-08-2025 08:56:58,0.511s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_NPWP_NIK""))",Chrome 139.0.7258.139,Click button NPWP NIK,,24-08-2025 08:56:58,24-08-2025 08:56:58,0.265s,PASSED
+"NPWP_COPY = getAttribute(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMOR_NPWP""), ""value"")",Chrome 139.0.7258.139,Verify Nomor NPWP,,24-08-2025 08:56:58,24-08-2025 08:56:58,0.233s,PASSED
+"verifyMatch(NPWP_COPY, RANDOM_NIK, false)",Chrome 139.0.7258.139,,,24-08-2025 08:56:58,24-08-2025 08:56:58,0.016s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN""))",Chrome 139.0.7258.139,Select Kendaraan,,24-08-2025 08:56:58,24-08-2025 08:56:59,0.246s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN""), ""Mobil"")",Chrome 139.0.7258.139,,,24-08-2025 08:56:59,24-08-2025 08:56:59,0.530s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:56:59,24-08-2025 08:57:00,0.457s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI""))",Chrome 139.0.7258.139,Select Kendaraan yang di cari,,24-08-2025 08:57:00,24-08-2025 08:57:00,0.490s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI""), ""Kendaraan Penumpang"")",Chrome 139.0.7258.139,,,24-08-2025 08:57:00,24-08-2025 08:57:01,0.487s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_KENDARAAN_YANG_DICARI""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:57:01,24-08-2025 08:57:01,0.435s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN""))",Chrome 139.0.7258.139,Select Tujuan Pembelian,,24-08-2025 08:57:01,24-08-2025 08:57:01,0.453s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN""), ""Pribadi"")",Chrome 139.0.7258.139,,,24-08-2025 08:57:01,24-08-2025 08:57:02,0.465s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_TUJUAN_PEMBELIAN""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:57:02,24-08-2025 08:57:02,0.438s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_EMAIL""), RANDOM_EMAIL)",Chrome 139.0.7258.139,Input email,,24-08-2025 08:57:02,24-08-2025 08:57:03,0.723s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KATA_SANDI""), PASSWORD)",Chrome 139.0.7258.139,Input Kata Sandi,,24-08-2025 08:57:03,24-08-2025 08:57:03,0.295s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_KONFIRMASI_KATA_SANDI""), PASSWORD)",Chrome 139.0.7258.139,Input Konfirmasi Kata Sandi,,24-08-2025 08:57:03,24-08-2025 08:57:04,0.263s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_SELANJUTNYA""))",Chrome 139.0.7258.139,Click button Selanjutnya,,24-08-2025 08:57:04,24-08-2025 08:57:04,0.282s,PASSED
+"""Form Data Pembayaran""",Chrome 139.0.7258.139,,,24-08-2025 08:57:04,24-08-2025 08:57:04,0.002s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NOMER_REKENING""), ACCOUNT_NUMBER)",Chrome 139.0.7258.139,Input Nomer Rekening,,24-08-2025 08:57:04,24-08-2025 08:57:05,0.578s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK""))",Chrome 139.0.7258.139,Select Bank,,24-08-2025 08:57:05,24-08-2025 08:57:05,0.289s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK""), ""BANK BCA"")",Chrome 139.0.7258.139,,,24-08-2025 08:57:05,24-08-2025 08:57:05,0.517s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_BANK""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:57:05,24-08-2025 08:57:06,0.444s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/FIELD_NAMA_PEMILIK_REKENING""), DataGenerator.getRandomName() + "" Test"")",Chrome 139.0.7258.139,Input Nama Pemilik Rekening,,24-08-2025 08:57:06,24-08-2025 08:57:06,0.710s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA""))",Chrome 139.0.7258.139,Select Sumber Data,,24-08-2025 08:57:07,24-08-2025 08:57:07,0.277s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA""), ""USAHA"")",Chrome 139.0.7258.139,,,24-08-2025 08:57:07,24-08-2025 08:57:07,0.473s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_SUMBER_DANA""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:57:07,24-08-2025 08:57:08,0.448s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN""))",Chrome 139.0.7258.139,Select Metode Pembayaran,,24-08-2025 08:57:08,24-08-2025 08:57:08,0.468s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN""), ""Bank Transfer"")",Chrome 139.0.7258.139,,,24-08-2025 08:57:08,24-08-2025 08:57:09,0.457s,PASSED
+"sendKeys(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/LOV_METODE_PEMBAYARAN""), Keys.chord(ENTER))",Chrome 139.0.7258.139,,,24-08-2025 08:57:09,24-08-2025 08:57:09,0.433s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/REGISTER_PAGE/BUTTON_DAFTAR""))",Chrome 139.0.7258.139,Click Button Daftar,,24-08-2025 08:57:09,24-08-2025 08:57:10,0.478s,PASSED
+delay(5),Chrome 139.0.7258.139,,,24-08-2025 08:57:10,24-08-2025 08:57:15,5.067s,PASSED
+currentUrl = getUrl(),Chrome 139.0.7258.139,Verify direct to login page,,24-08-2025 08:57:15,24-08-2025 08:57:15,0.052s,PASSED
+"verifyMatch(currentUrl, ""https://auction.lelangmobilku.co.id/login"", true)",Chrome 139.0.7258.139,,,24-08-2025 08:57:15,24-08-2025 08:57:15,0.017s,PASSED
+,,,,,,,
+Test Cases/LELANG_MOBILKU/TC_002_LOGIN,Chrome 139.0.7258.139,,,24-08-2025 08:57:15,24-08-2025 08:57:37,22.512s,PASSED
+"openBrowser("""")",Chrome 139.0.7258.139,,,24-08-2025 08:57:15,24-08-2025 08:57:18,3.126s,PASSED
+maximizeWindow(),Chrome 139.0.7258.139,,,24-08-2025 08:57:18,24-08-2025 08:57:18,0.361s,PASSED
+"DIRECT_URL = ""https://"" + BASIC_USERNAME + "":"" + BASIC_PASSWORD + ""@"" + BASE_URL.replace(""https://"", """")",Chrome 139.0.7258.139,,,24-08-2025 08:57:18,24-08-2025 08:57:18,0.020s,PASSED
+navigateToUrl(DIRECT_URL),Chrome 139.0.7258.139, Navigate url ,,24-08-2025 08:57:18,24-08-2025 08:57:19,0.933s,PASSED
+"setText(findTestObject(""Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_EMAIL""), RANDOM_EMAIL_REGISTER)",Chrome 139.0.7258.139,Input Email,,24-08-2025 08:57:19,24-08-2025 08:57:21,1.624s,PASSED
+"setEncryptedText(findTestObject(""Object Repository/LELANG_MOBILKU/LOGIN_PAGE/FIELD_PASSWORD""), PASSWORD)",Chrome 139.0.7258.139,Input Password,,24-08-2025 08:57:21,24-08-2025 08:57:22,0.910s,PASSED
+"switchToFrame(findTestObject(""Object Repository/LELANG_MOBILKU/LOGIN_PAGE/RECAPCHA""), 0)",Chrome 139.0.7258.139,,,24-08-2025 08:57:22,24-08-2025 08:57:22,0.389s,WARNING
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_NOT_ROBOT""))",Chrome 139.0.7258.139,,,24-08-2025 08:57:22,24-08-2025 08:57:22,0.232s,PASSED
+switchToDefaultContent(),Chrome 139.0.7258.139,,,24-08-2025 08:57:22,24-08-2025 08:57:22,0.055s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/LOGIN_PAGE/CHECK_REMEMBER_ME""))",Chrome 139.0.7258.139,,,24-08-2025 08:57:22,24-08-2025 08:57:31,8.991s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/LOGIN_PAGE/BUTTON_MASUK""))",Chrome 139.0.7258.139,,,24-08-2025 08:57:31,24-08-2025 08:57:32,0.670s,PASSED
+delay(5),Chrome 139.0.7258.139,,,24-08-2025 08:57:32,24-08-2025 08:57:37,5.068s,PASSED
+currentUrl = getUrl(),Chrome 139.0.7258.139,Verify direct to data diri page,,24-08-2025 08:57:37,24-08-2025 08:57:37,0.030s,PASSED
+"verifyMatch(currentUrl, ""https://auction.lelangmobilku.co.id/profil/data-diri"", true)",Chrome 139.0.7258.139,,,24-08-2025 08:57:37,24-08-2025 08:57:37,0.003s,PASSED
+,,,,,,,
+Test Cases/LELANG_MOBILKU/TC_003_DEPOSIT,Chrome 139.0.7258.139,,,24-08-2025 08:57:37,24-08-2025 08:58:02,24.314s,PASSED
+"callTestCase(findTestCase(""LELANG_MOBILKU/TC_002_LOGIN""), [:], STOP_ON_FAILURE)",Chrome 139.0.7258.139,,,24-08-2025 08:57:38,24-08-2025 08:58:01,22.974s,PASSED
+"click(findTestObject(""Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TAB_DEBOSIT""))",Chrome 139.0.7258.139,,,24-08-2025 08:58:01,24-08-2025 08:58:01,0.331s,PASSED
+currentUrl = getUrl(),Chrome 139.0.7258.139,,,24-08-2025 08:58:01,24-08-2025 08:58:01,0.073s,PASSED
+"verifyMatch(currentUrl, "".*profil/deposit.*"", true)",Chrome 139.0.7258.139,,,24-08-2025 08:58:01,24-08-2025 08:58:01,0.006s,PASSED
+"verifyElementText(findTestObject(""Object Repository/LELANG_MOBILKU/PROFILE_PAGE/TITLE_PAGE_DEPOSIT""), ""Deposit"")",Chrome 139.0.7258.139,,,24-08-2025 08:58:01,24-08-2025 08:58:02,0.577s,PASSED

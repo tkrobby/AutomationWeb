@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>FIELD_KONFIRMASI_KATA_SANDI</name>
+   <tag></tag>
+   <elementGuidId>62a7dea3-44f6-472e-9665-34d46cc8697d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@name='confirm_password']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@name='confirm_password']</value>
+      <webElementGuid>576c3af2-156c-4cde-84b0-6dc96c7af47f</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

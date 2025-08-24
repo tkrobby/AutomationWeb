@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>FIELD_TANGGAL_LAHIR</name>
+   <tag></tag>
+   <elementGuidId>e9254f0f-573e-472b-8bb4-d4e2e21cef6e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@placeholder='DD/MM/YYYY']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@placeholder='DD/MM/YYYY']</value>
+      <webElementGuid>c847526a-fbc5-4b5a-98a2-23c32704ffbc</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

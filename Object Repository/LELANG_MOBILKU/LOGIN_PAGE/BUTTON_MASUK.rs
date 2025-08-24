@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>BUTTON_MASUK</name>
+   <tag></tag>
+   <elementGuidId>6c8bb041-c4bc-4594-a43c-5220b8e8537f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id=&quot;app&quot;]/div/div[1]/div/div/div/form/button</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id=&quot;app&quot;]/div/div[1]/div/div/div/form/button</value>
+      <webElementGuid>f69851dd-2472-46c9-bbf8-aaf128642d88</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

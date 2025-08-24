@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>BUTTON_SELANJUTNYA</name>
+   <tag></tag>
+   <elementGuidId>b5aa4279-3ae3-4485-b11c-79847bb03410</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//button[contains(.,'Selanjutnya')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[contains(.,'Selanjutnya')]</value>
+      <webElementGuid>9dbad262-fb11-4880-9b8e-354be7a53aef</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

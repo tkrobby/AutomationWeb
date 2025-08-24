@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>CHECK_NOT_ROBOT</name>
+   <tag></tag>
+   <elementGuidId>978b3004-e721-47cf-9962-2b42b221c269</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//span[@id='recaptcha-anchor']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//span[@id='recaptcha-anchor']</value>
+      <webElementGuid>cd441a19-489c-4233-b05f-5c475dd41be8</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

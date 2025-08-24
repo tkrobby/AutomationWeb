@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>FIELD_KATA_SANDI</name>
+   <tag></tag>
+   <elementGuidId>a08fa404-13fa-4748-9ab6-f4c72c69d85e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@name='new_password']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@name='new_password']</value>
+      <webElementGuid>92b94448-b757-4e45-a4ce-80a9adb67fa7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
